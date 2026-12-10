@@ -9,4 +9,4 @@
 - **Автообновление:** встроенная проверка и загрузка новых версий прямо из меню настроек приложения.
 
 ## Скачать
-Актуальную версию APK всегда можно скачать в разделе **[Releases](https://github.com)** или в нашем Telegram-канале: **[@f1watvch](https://t.me)**.
+Актуальную версию APK всегда можно скачать в разделе **[Releases](https://github.com/feodorminskbelarus-glitch/F1WATVCH-releases/releases/)** или в нашем Telegram-канале: **[@f1watvch](https://t.me/f1watvch)**.
